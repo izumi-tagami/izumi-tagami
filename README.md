@@ -1,16 +1,24 @@
-## Hi there 👋
+# こんにちは、田上いずみです！
 
-<!--
-**izumi-tagami/izumi-tagami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+UIUXも含めた設計ができるアプリ開発者を目指しています。
 
-Here are some ideas to get you started:
+## 使える技術
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Design
+- Figma
+- Adobe Illustrator
+- Adobe Photoshop
+
+### Web Development
+- HTML / CSS
+
+## Currently Learning
+- PHP
+- Laravel
+- Blade
+- JavaScript
+
+### Other Tools
+- Git / GitHub
+- WordPress
+- VS Code
